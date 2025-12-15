@@ -1,0 +1,14 @@
+C:\Users\lalet\source\repos\labiiii\дата и время\bin\Debug\net10.0\дата и время.exe
+C:\Users\lalet\source\repos\labiiii\дата и время\bin\Debug\net10.0\дата и время.deps.json
+C:\Users\lalet\source\repos\labiiii\дата и время\bin\Debug\net10.0\дата и время.runtimeconfig.json
+C:\Users\lalet\source\repos\labiiii\дата и время\bin\Debug\net10.0\дата и время.dll
+C:\Users\lalet\source\repos\labiiii\дата и время\bin\Debug\net10.0\дата и время.pdb
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.AssemblyInfoInputs.cache
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.AssemblyInfo.cs
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.csproj.CoreCompileInputs.cache
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.dll
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\refint\дата и время.dll
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.pdb
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\дата и время.genruntimeconfig.cache
+C:\Users\lalet\source\repos\labiiii\дата и время\obj\Debug\net10.0\ref\дата и время.dll

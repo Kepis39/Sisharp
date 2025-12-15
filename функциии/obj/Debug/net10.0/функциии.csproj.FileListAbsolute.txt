@@ -1,0 +1,14 @@
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.AssemblyInfoInputs.cache
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.AssemblyInfo.cs
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.csproj.CoreCompileInputs.cache
+C:\Users\lalet\source\repos\labiiii\функциии\bin\Debug\net10.0\функциии.exe
+C:\Users\lalet\source\repos\labiiii\функциии\bin\Debug\net10.0\функциии.deps.json
+C:\Users\lalet\source\repos\labiiii\функциии\bin\Debug\net10.0\функциии.runtimeconfig.json
+C:\Users\lalet\source\repos\labiiii\функциии\bin\Debug\net10.0\функциии.dll
+C:\Users\lalet\source\repos\labiiii\функциии\bin\Debug\net10.0\функциии.pdb
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.dll
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\refint\функциии.dll
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.pdb
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\функциии.genruntimeconfig.cache
+C:\Users\lalet\source\repos\labiiii\функциии\obj\Debug\net10.0\ref\функциии.dll

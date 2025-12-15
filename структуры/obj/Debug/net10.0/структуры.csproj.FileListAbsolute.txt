@@ -1,0 +1,4 @@
+C:\Users\lalet\source\repos\labiiii\структуры\obj\Debug\net10.0\структуры.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lalet\source\repos\labiiii\структуры\obj\Debug\net10.0\структуры.AssemblyInfoInputs.cache
+C:\Users\lalet\source\repos\labiiii\структуры\obj\Debug\net10.0\структуры.AssemblyInfo.cs
+C:\Users\lalet\source\repos\labiiii\структуры\obj\Debug\net10.0\структуры.csproj.CoreCompileInputs.cache
