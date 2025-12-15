@@ -1,42 +1,30 @@
-﻿//функции средний уровень вариант 23
+﻿//функции средний уровень 
 
-int[,] m = new int[4, 8];
-Random r = new Random();
+Random rnd = new Random();
+int[] arr = new int[16];
+for (int i = 0; i < 16; i++) arr[i] = rnd.Next(10, 99);
+
+int n = 4;
+int[,] lower = new int[n, n];
+int pos = 0;
 
 
-for (int i = 0; i < 4; i++)
-    for (int j = 0; j < 8; j++)
-        m[i, j] = r.Next(-10, 10);
+for (int i = 0; i < n; i++)
+    for (int j = 0; j <= i; j++)
+        lower[i, j] = arr[pos++];
 
 
-Console.WriteLine("Матрица:");
-for (int i = 0; i < 4; i++)
+int[,] upper = new int[n, n];
+for (int i = 0; i < n; i++)
+    for (int j = 0; j < n; j++)
+        upper[i, j] = lower[j, i];
+
+
+Console.WriteLine("Числа: " + string.Join(" ", arr));
+Console.WriteLine("\nВерхняя треугольная матрица:");
+for (int i = 0; i < n; i++)
 {
-    for (int j = 0; j < 8; j++)
-        Console.Write(m[i, j].ToString().PadLeft(3) + " ");
+    for (int j = 0; j < n; j++)
+        Console.Write(upper[i, j] + " ");
     Console.WriteLine();
-}
-
-
-double product = 1;
-int positiveCount = 0;
-
-foreach (int num in m)
-{
-    if (num > 0)
-    {
-        product *= num;
-        positiveCount++;
-    }
-}
-
-
-if (positiveCount > 0)
-{
-    double geometricMean = Math.Pow(product, 1.0 / positiveCount);
-    Console.WriteLine($"\nСреднее геометрическое {positiveCount} положительных элементов: {geometricMean:F4}");
-}
-else
-{
-    Console.WriteLine("\nВ матрице нет положительных элементов!");
 }
