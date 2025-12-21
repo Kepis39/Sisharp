@@ -1,30 +1,53 @@
-﻿//функции средний уровень 
+//функции средний уровень вариант 17
 
-Random rnd = new Random();
-int[] arr = new int[16];
-for (int i = 0; i < 16; i++) arr[i] = rnd.Next(10, 99);
+double[,] BuildUpperTriangularMatrix(double[] elements, int elementCount)
+{
+    int n = 0;
+    while (n * (n + 1) / 2 < elementCount)
+    {
+        n++;
+    }
 
-int n = 4;
-int[,] lower = new int[n, n];
-int pos = 0;
+    double[,] matrix = new double[n, n];
 
+    int index = 0;
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = i; j < n; j++)
+        {
+            if (index < elementCount)
+            {
+                matrix[i, j] = elements[index];
+                index++;
+            }
+            else
+            {
+                matrix[i, j] = 0; 
+            }
+        }
+    }
 
-for (int i = 0; i < n; i++)
-    for (int j = 0; j <= i; j++)
-        lower[i, j] = arr[pos++];
+    return matrix;
+}
+double[] rowMatrix = new double[16];
+for (int i = 0; i < 16; i++)
+{
+    rowMatrix[i] = i + 1; 
+}
 
+Console.WriteLine("Исходная строка:");
+Console.WriteLine(string.Join(" ", rowMatrix));
+Console.WriteLine();
 
-int[,] upper = new int[n, n];
-for (int i = 0; i < n; i++)
-    for (int j = 0; j < n; j++)
-        upper[i, j] = lower[j, i];
+double[,] upperTriangular = BuildUpperTriangularMatrix(rowMatrix, rowMatrix.Length);
 
-
-Console.WriteLine("Числа: " + string.Join(" ", arr));
-Console.WriteLine("\nВерхняя треугольная матрица:");
+int n = upperTriangular.GetLength(0);
+Console.WriteLine($"Верхняя треугольная матрица {n}x{n}:");
 for (int i = 0; i < n; i++)
 {
     for (int j = 0; j < n; j++)
-        Console.Write(upper[i, j] + " ");
+    {
+        Console.Write(upperTriangular[i, j].ToString().PadLeft(3) + " ");
+    }
     Console.WriteLine();
 }
